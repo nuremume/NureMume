@@ -8,7 +8,7 @@ Building practical solutions, learning modern technologies, and
 exploring how technology can solve real-world problems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/nuremume)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](linkedin.com/in/nuredinmume)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nuredinmume)
 
 
 ------------------------------------------------------------------------
@@ -88,7 +88,7 @@ I'm always interested in learning, sharing ideas, and connecting with
 people in technology.
 
 -   **GitHub:**  (https://github.com/nuremume)
--   **LinkedIn:** [Your LinkedIn profile](linkedin.com/in/nuredinmume)
+-   **LinkedIn:** [Your LinkedIn profile](https://www.linkedin.com/in/nuredinmume)
 -   **Portfolio:** [Your portfolio website](YOUR_PORTFOLIO_URL)
 
 ------------------------------------------------------------------------
