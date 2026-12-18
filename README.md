@@ -1,4 +1,5 @@
-::: {align="center"}
+<img width="400" height="400" alt="Nuur" src="https://github.com/user-attachments/assets/c655d5e6-622d-4ad9-bda2-f2e2b51159d5" />
+
 # Nure Mume Yusuf
 
 ### IT Student · Aspiring Software Developer · Technology Enthusiast
