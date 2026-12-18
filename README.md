@@ -87,14 +87,13 @@ ongoing development work.
 I'm always interested in learning, sharing ideas, and connecting with
 people in technology.
 
--   **GitHub:**
-    (https://github.com/nuremume)
--   **LinkedIn:** [Your LinkedIn profile](YOUR_LINKEDIN_URL)
+-   **GitHub:**  (https://github.com/nuremume)
+-   **LinkedIn:** [Your LinkedIn profile](www.linkedin.com/in/nuredinmume)
 -   **Portfolio:** [Your portfolio website](YOUR_PORTFOLIO_URL)
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 **NUUR TECHNOLOGIES**
 
 *Learn. Build. Innovate.*
