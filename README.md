@@ -88,8 +88,7 @@ I'm always interested in learning, sharing ideas, and connecting with
 people in technology.
 
 -   **GitHub:**
-    (https://github.com/nuremume<img width="400" height="400" alt="Nuur" src="https://github.com/user-attachments/assets/473d3b6e-aefb-4ab9-9578-e8696a023b30" />
-)
+    (https://github.com/nuremume)
 -   **LinkedIn:** [Your LinkedIn profile](YOUR_LINKEDIN_URL)
 -   **Portfolio:** [Your portfolio website](YOUR_PORTFOLIO_URL)
 
